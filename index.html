@@ -1,0 +1,214 @@
+<!doctype html><html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Я уже худела. Как сделать так, чтобы вес снова не вернулся? · Втянулась</title>
+  <meta name="description" content="Какие привычки стоит выстроить ещё по пути к результату.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Я уже худела. Как сделать так, чтобы вес снова не вернулся?">
+  <meta property="og:description" content="Какие привычки стоит выстроить ещё по пути к результату.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+  <style>
+    /* ===== ПАЛИТРА: светлая тема. Пример: медицина и здоровье (белый, светло-серый, спокойный голубой) ===== */
+    :root{
+      --bg:#FFFFFF;          /* фон страницы */
+      --surface:#FFFFFF;     /* карточки */
+      --surface2:#F5EFF5;    /* кнопки, второстепенные плашки */
+      --border:#E3D9E3;      /* рамки и линии */
+      --text:#2F2530;        /* основной текст */
+      --muted:#685A69;       /* подписи, приглушённый текст */
+      --accent:#713D6C;      /* ОДИН акцент: заголовки-подписи, номера, кнопки, главная мысль */
+      --accent-ink:#FFFFFF;  /* текст на акцентном фоне */
+      --accent-soft:rgba(113,61,108,.10); /* мягкая подложка акцента */
+      --good:#2E8B6A;        /* «как на самом деле», «можно» */
+      --bad:#C0504D;         /* «что кажется», «нельзя» */
+      --shadow:0 18px 50px rgba(27,39,51,.07);
+    }
+    /* ===== ПАЛИТРА: тёмная тема (те же роли, инвертированные значения) ===== */
+    html[data-theme="dark"]{
+      --bg:#1C151D;--surface:#2B202C;--surface2:#352737;--border:#554254;
+      --text:#F4EDF4;--muted:#C9B6C8;--accent:#E6B7DE;--accent-ink:#1C151D;
+      --accent-soft:rgba(230,183,222,.14);--good:#5BC49A;--bad:#E58A85;
+      --shadow:0 18px 50px rgba(0,0,0,.28);
+    }
+
+    /* ===== База ===== */
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;transition:background .2s,color .2s}
+    a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+    strong{font-weight:800}
+    em{font-style:italic;font-weight:500}
+    img{max-width:100%;display:block}
+    .progress{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:100}
+
+    /* ===== Шапка: имя эксперта или проекта + кнопки ===== */
+    header.site{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px)}
+    .head{max-width:960px;height:64px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{font-size:15px;font-weight:900;letter-spacing:-.4px;white-space:nowrap;text-decoration:none;color:var(--text)}
+    .logo span{color:var(--accent)}
+    .actions{display:flex;gap:8px}
+    .btn{height:38px;border:1px solid var(--border);border-radius:999px;background:var(--surface2);color:var(--text);font:700 12px 'Montserrat',sans-serif;padding:0 14px;cursor:pointer}
+    .btn:hover{border-color:var(--accent)}
+
+    main{max-width:960px;margin:0 auto;padding:0 24px 80px}
+    article{max-width:780px;margin:0 auto}
+
+    /* ===== Первый экран ===== */
+    .hero{padding:60px 0 36px;border-bottom:1px solid var(--border);max-width:860px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:6px 12px;font-size:11px;letter-spacing:1.1px;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(34px,6vw,60px);letter-spacing:-2px;line-height:1.06;margin:18px 0 18px;font-weight:900}
+    .lead{font-size:clamp(17px,2.2vw,21px);line-height:1.55;color:var(--muted);font-style:italic;font-weight:500;margin:0}
+    .author-chip{display:flex;align-items:center;gap:12px;margin-top:26px}
+    .author-chip .ava{width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:900;overflow:hidden}
+    .author-chip .ava img{width:100%;height:100%;object-fit:cover}
+    .author-chip b{display:block;font-size:14px}.author-chip span{font-size:12.5px;color:var(--muted)}
+
+    /* ===== Зацеп и главное обещание ===== */
+    .intro{margin:34px 0 0}
+    .intro p{font-size:18px;line-height:1.65}
+    .promise{display:grid;grid-template-columns:1.3fr .9fr;gap:14px;margin:26px 0 0}
+    .card{padding:22px 24px;border:1px solid var(--border);border-radius:20px;background:var(--surface);box-shadow:var(--shadow)}
+    .card.accent{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+    .card .label{font-size:10.5px;text-transform:uppercase;letter-spacing:1.1px;font-weight:900;opacity:.75;margin-bottom:10px}
+    .card ul{margin:0;padding-left:18px}.card li{margin:6px 0;font-weight:600;font-size:15px}
+    .card p{margin:0;font-weight:600;font-size:15px;line-height:1.55}
+
+    /* ===== Содержание ===== */
+    .toc{margin:34px 0 52px;padding:20px 22px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+    .toc h2{margin:0 0 12px;font-size:17px;letter-spacing:-.3px}
+    .toc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+    .toc a{font-size:13.5px;color:var(--muted);text-decoration:none;font-weight:600}.toc a:hover{color:var(--accent)}
+
+    /* ===== Разделы ===== */
+    section{margin:0 0 64px}
+    .kicker{color:var(--accent);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px;margin-bottom:8px}
+    h2{font-size:clamp(26px,4vw,38px);line-height:1.15;letter-spacing:-1.2px;margin:0 0 22px;font-weight:900}
+    h3{font-size:21px;line-height:1.3;letter-spacing:-.4px;margin:32px 0 12px;font-weight:800}
+    p{margin:0 0 16px}
+    .big{font-size:20px;line-height:1.58;font-weight:600}
+    ul,ol{padding-left:22px;margin:12px 0 20px}li{margin:7px 0;padding-left:3px}
+    hr.sep{border:0;border-top:1px solid var(--border);margin:56px 0}
+
+    /* Выноска: важное замечание, предупреждение, «этот список общий» */
+    .callout{margin:24px 0;padding:20px 22px;border-radius:16px;background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent)}
+    .callout .cap{font-size:10.5px;font-weight:900;color:var(--accent);letter-spacing:1.1px;text-transform:uppercase;margin-bottom:6px}
+    .callout p:last-child{margin-bottom:0}
+    .callout.warn{border-left-color:var(--bad)}.callout.warn .cap{color:var(--bad)}
+
+    /* Главная мысль (> 💡 в статье) */
+    blockquote{margin:28px 0;padding:24px 26px;border-radius:20px;background:var(--accent);color:var(--accent-ink);font-size:clamp(19px,2.6vw,24px);line-height:1.42;font-weight:800;letter-spacing:-.3px}
+    blockquote p{margin:0}
+
+    /* Миф: что кажется / как на самом деле / вывод */
+    .myth{margin:22px 0 30px}
+    .myth h3{margin-top:0}
+    .compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .panel{padding:18px 20px;border-radius:16px;border:1px solid var(--border);background:var(--surface)}
+    .panel .tag{font-size:10.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+    .panel.seems{border-top:4px solid var(--bad)}.panel.seems .tag{color:var(--bad)}
+    .panel.truth{border-top:4px solid var(--good)}.panel.truth .tag{color:var(--good)}
+    .panel p{margin:0;font-size:15px}
+    .verdict{margin-top:12px;padding:14px 18px;border-radius:14px;background:var(--accent-soft);font-weight:700;font-size:15px}
+
+    /* Цепочка причин (1️⃣ ⬇️ 2️⃣ в статье) */
+    .chain{display:grid;gap:0;margin:24px 0}
+    .link{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 18px;border:1px solid var(--border);border-radius:16px;background:var(--surface)}
+    .link .n{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);font-weight:900}
+    .link b{display:block;margin-bottom:2px}.link span{color:var(--muted);font-size:14.5px}
+    .down{justify-self:center;width:2px;height:22px;background:var(--accent);opacity:.45;margin-left:-0px}
+    .link.final{border-color:var(--accent);background:var(--accent-soft)}
+
+    /* Шаги, упражнения, проверка: карточка с номером и местом под медиа */
+    .steps{display:grid;gap:14px;margin:24px 0}
+    .step+.step,.step+.callout{margin-top:14px}
+    .step{border:1px solid var(--border);border-radius:18px;background:var(--surface);overflow:hidden;box-shadow:var(--shadow)}
+    .step-body{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 20px}
+    .step .n{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:900}
+    .step h3{margin:4px 0 8px;font-size:18px}
+    .step p,.step li{font-size:15px}.step p:last-child{margin-bottom:0}
+    .meta{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+    .meta span{font-size:12px;font-weight:700;color:var(--muted);background:var(--surface2);border-radius:999px;padding:4px 10px}
+
+    /* Скриншот или фото */
+    figure.shot{margin:22px 0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--surface)}
+    figure.shot img{width:100%;height:auto;cursor:zoom-in}
+    figure.shot figcaption{padding:10px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--border)}
+    .step figure.shot{margin:0;border:0;border-top:1px solid var(--border);border-radius:0}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+    .gallery figure.shot{margin:0}
+
+    /* Видео 16:9 */
+    .video{margin:22px 0;border-radius:16px;overflow:hidden;border:1px solid var(--border);background:#000;aspect-ratio:16/9}
+    .video iframe,.video video{width:100%;height:100%;border:0;display:block}
+    .step .video{margin:0;border:0;border-top:1px solid var(--border);border-radius:0}
+
+    /* Место под медиа, если файла или ссылки пока нет */
+    .ph{display:grid;place-items:center;align-content:center;text-align:center;gap:6px;padding:28px 18px;min-height:180px;background:repeating-linear-gradient(135deg,var(--surface2) 0 12px,var(--surface) 12px 24px);color:var(--muted);font-size:13.5px;font-weight:600}
+    .ph b{color:var(--text);font-size:14px}
+    .video .ph{height:100%;min-height:0}
+
+    /* История клиента: с чем пришёл / что сделали / что изменилось */
+    .story{margin:22px 0;padding:22px 24px;border-radius:18px;border:1px solid var(--border);background:var(--surface)}
+    .story h3{margin:0 0 12px}
+    .story dl{margin:0;display:grid;gap:10px}
+    .story dt{font-size:10.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--accent)}
+    .story dd{margin:0;font-size:15px}
+
+    /* Кто я */
+    .author{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:start;padding:22px;border-radius:20px;border:1px solid var(--border);background:var(--surface);margin:20px 0 0}
+    .author .photo{width:120px;height:120px;border-radius:18px;background:var(--accent-soft);overflow:hidden;display:grid;place-items:center;color:var(--accent);font-weight:900;font-size:34px}
+    .author .photo img{width:100%;height:100%;object-fit:cover}
+    .author ul{margin:8px 0 0}
+
+    /* Финальный оффер */
+    .cta{margin:24px 0 0;padding:30px 28px;border-radius:24px;background:var(--accent);color:var(--accent-ink)}
+    .cta h2{color:var(--accent-ink);margin-bottom:14px}
+    .cta p{font-size:16px}
+    .cta ul{margin:10px 0 22px}
+    .cta .button{display:inline-block;background:var(--accent-ink);color:var(--accent);font-weight:900;font-size:15px;text-decoration:none;padding:15px 26px;border-radius:999px}
+    .cta .alt{display:block;margin-top:14px;font-size:13.5px;opacity:.85}
+
+    footer{max-width:780px;margin:0 auto;padding-top:28px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+
+    /* Просмотр картинки крупно */
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;place-items:center;z-index:200;padding:20px;cursor:zoom-out}
+    .lightbox.open{display:grid}.lightbox img{max-height:92vh;border-radius:10px}
+
+    @media(max-width:720px){
+      .head,main{padding-left:16px;padding-right:16px}
+      .hero{padding-top:40px}h1{letter-spacing:-1.2px}
+      .promise,.compare,.toc-grid,.gallery{grid-template-columns:1fr}
+      .author{grid-template-columns:1fr}.author .photo{width:96px;height:96px}
+      .top-text{display:none}section{margin-bottom:52px}.big{font-size:18px}
+      .cta{padding:24px 20px}
+    }
+  
+.hero{margin-inline:auto;padding-block:clamp(36px,7vw,80px);max-width:780px}
+.hero h1{max-width:19ch;text-wrap:balance}.toc a{display:block;padding:5px 0}
+article{overflow-wrap:anywhere}.btn{min-height:44px}.toc{margin-bottom:40px}
+article section{margin-bottom:48px}section:target h2{text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:.14em}
+ol{list-style-position:outside}ol li{padding:14px 14px 14px 8px;border-bottom:1px solid var(--border)}ol li::marker{font-weight:bold;color:var(--accent)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.review{margin:1rem 0}.review img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border)}#reviews summary{padding:12px 0;color:var(--accent);cursor:pointer;font-weight:700}</style>
+</head>
+<body><div class="progress" id="progress"></div><header class="site"><div class="head"><a class="logo" href="#top"><span>Втянулась</span> · Андрей</a><button type="button" class="btn" id="themeBtn" aria-label="Переключить тему">☾</button></div></header><main id="top"><section class="hero"><h1 id="я-уже-худела.-как-сделать-так-чтобы-вес-снова-не-вернулся">Я уже худела. Как сделать так, чтобы вес снова не вернулся?</h1><p class="lead"><em>Какие привычки стоит выстроить ещё по пути к результату.</em></p></section><article><div class="intro"><p>Если вы уже худели и вес вернулся, вспомните одно правило, от которого вы тогда устали больше всего. Вы вздохнули с облегчением, когда наконец смогли съесть обычную порцию? Перестали брать весы в отпуск? Вернули в меню любимую еду, которую до этого разрешали себе только по праздникам? Именно с этого правила я бы начал разговор о вашей следующей попытке.</p></div><div class="callout"><p>В конце мы разберём ваш обычный завтрак. Вы увидите, насколько точно представляете, что у вас на тарелке, и с чем стоит разобраться один раз, чтобы завтра было проще. Для проверки пригодятся данные с упаковок или из приложения, которым вы пользуетесь.</p></div><p>Меня зовут Андрей. Я восемь лет работаю фитнес-тренером и за это время занимался более чем с сотней девушек. Когда ко мне приходит девушка, которая устала себя ограничивать, я прошу её описать привычный рацион. Так мы можем сохранить еду, которую она любит, и понять, какие изменения ей действительно пригодятся.</p><nav class="toc" aria-label="Содержание"><h2>Содержание</h2><div class="toc-grid"><a href="#breakfast">🔍 Как будет выглядеть завтрак, когда вы похудеете?</a><a href="#tracking">🧩 Что происходит, когда заканчиваются силы всё записывать</a><a href="#practice">🚗 Почему знакомую порцию легче оценить на глаз</a><a href="#portions">🍽 Как сохранить сытную порцию</a><a href="#avocado">🥑 Что показал завтрак с авокадо</a><a href="#exercise">📝 Проверьте свой обычный завтрак</a><a href="#reviews">💬 Отзывы о работе с Андреем</a><a href="#join">🤝 Как продолжить в группе «Втянулась»</a></div></nav><section class="" id="breakfast"><h2 id="как-будет-выглядеть-завтрак-когда-вы-похудеете">🔍 Как будет выглядеть завтрак, когда вы похудеете?</h2><p>Представьте обычный рабочий вторник уже после похудения. Вы собираетесь на работу, времени немного, в холодильнике привычные продукты. Как вы решите, сколько еды положить на тарелку, чтобы наесться?</p><p>Если единственным ориентиром во время диеты было «возьми поменьше», вопрос остаётся открытым. На какое-то время можно уменьшить порцию привычного блюда. Но если после завтрака вы регулярно встаёте из-за стола голодной, вполне понятно, почему однажды захочется положить себе столько, сколько ели раньше.</p></section><section class="" id="tracking"><h2 id="что-происходит-когда-заканчиваются-силы-всё-записывать">🧩 Что происходит, когда заканчиваются силы всё записывать</h2><p>В моей практике девушки чаще всего устают от трёх вещей: маленьких порций, запретов на любимые продукты и необходимости взвешивать каждый кусочек. Представьте, что вы честно заполняли приложение, пока оно показывало нужную цифру. Чему вы за это время научились? Возможно, вы уже на глаз узнаёте свою порцию. А возможно, просто каждый раз доверяли расчёт приложению. Во втором случае после отказа от записей ориентир исчезает вместе с ними.</p><p>Возврат веса бывает и по другим причинам. Возьмём семаглутид — действующее вещество «Оземпика». В одном из исследований учёные наблюдали за участниками ещё год после того, как те закончили принимать семаглутид в дозе 2,4 мг и завершили программу поддержки. За этот год участники в среднем набрали обратно около двух третей сброшенного веса. Эти данные описывают результат группы. По ним нельзя судить о привычках конкретного человека или решать, когда ему прекращать лечение. Изменения в назначенном лечении обсуждают с врачом. Полный текст исследования: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252/" class="uri">https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252/</a></p><p>В работе с питанием я предлагаю начать с вопроса, на который мы с вами можем ответить за своим столом: что именно вы уже умеете делать самостоятельно?</p></section><section class="" id="practice"><h2 id="почему-знакомую-порцию-легче-оценить-на-глаз">🚗 Почему знакомую порцию легче оценить на глаз</h2><p>Вспомните первые поездки за рулём. Перед поворотом приходилось сознательно вспоминать каждое действие. С опытом вы всё так же смотрите в зеркало и включаете поворотник, но порядок уже знаком.</p><p>С едой у нас есть похожая возможность для практики. Мы покупаем одни и те же продукты, берём любимую тарелку, повторяем несколько завтраков. Сегодня вы узнали, сколько белков, жиров и углеводов в вашей порции. В следующий раз положили примерно столько же и вспомнили цифры. А в другой день заметили, что одного из продуктов взяли вдвое больше. Теперь понятно, какая часть завтрака изменилась и что при желании стоит перепроверить.</p><blockquote>
+<p>По моим наблюдениям, примерно за два месяца такой практики многие девушки уже могут приблизительно сказать, сколько белков, жиров и углеводов съели в знакомом блюде. Это навык, которым можно воспользоваться и в то утро, когда вести записи совсем не хочется.</p>
+</blockquote></section><section class="" id="portions"><h2 id="как-сохранить-сытную-порцию">🍽 Как сохранить сытную порцию</h2><p>Когда мы разбираем питание индивидуально, я часто вижу, что жиров в рационе девушки больше её ориентира, а белков и углеводов — меньше. В такой ситуации я предлагаю посмотреть на пропорции продуктов. Если в обеде много заправки, а курицы и гарнира едва хватило на несколько вилок, можно попробовать положить меньше заправки и больше курицы и гарнира. Важная проверка — наелись ли вы таким обедом и захотите ли приготовить его ещё раз.</p><p>Ваша тарелка может выглядеть иначе. Начните с того блюда, которое действительно едите. Иногда за месяц таких небольших изменений привычный рацион моих клиенток заметно меняется, хотя начинали мы с одного приёма пищи.</p></section><section class="story" id="avocado"><h2 id="что-показал-завтрак-с-авокадо">🥑 Что показал завтрак с авокадо</h2><p>Одна моя клиентка регулярно добавляла в завтрак авокадо. Продукт был популярен, и у неё не возникало особых вопросов к этому выбору. Когда мы разобрали порции всех продуктов, выяснилось, что за <strong>весь завтрак</strong> она получала примерно столько жиров, сколько мы рассчитали ей на день.</p><p>Если бы мы просто вычеркнули авокадо, у девушки появилось бы ещё одно правило про запрещённую еду. Разбор даёт ей более полезный ориентир: сколько жиров приходится на её обычную порцию и как меняется весь завтрак, если взять другое количество. С этим знанием любимый продукт можно оставить в меню.</p></section><section class="" id="exercise"><h2 id="проверьте-свой-обычный-завтрак">📝 Проверьте свой обычный завтрак</h2><ol type="1">
+<li><strong>Вспомните тарелку целиком.</strong> Запишите, что вы ели и примерно сколько. Добавьте то, что легко пропустить: масло на сковороде, молоко в кофе, ложку соуса.</li>
+<li><strong>Сначала сделайте свою оценку.</strong> До проверки укажите, сколько граммов белков, жиров и углеводов, по вашему ощущению, было во всём завтраке. Если не знаете, поставьте знак вопроса. Выберите один продукт и отдельно прикиньте, сколько белка, жиров или углеводов было именно в вашей порции. Например, сколько жиров было в порции авокадо.</li>
+<li><strong>Сверьтесь один раз.</strong> Возьмите данные с упаковок или из приложения и пересчитайте их на свою порцию. Если завтрак уже съеден и количество трудно вспомнить, повторите проверку, когда приготовите его снова. Для ориентира: если в 100 г продукта указано 10 г белка, то в порции 150 г будет 15 г.</li>
+<li><strong>Найдите одно расхождение.</strong> Сравните свою оценку выбранного продукта с расчётом. Что удивило вас в составе привычной порции? Закончите фразу: «Теперь я знаю, что в моей обычной порции ___ примерно ___ г белков / жиров / углеводов».</li>
+</ol><p>Сохраните эту строку. При следующем похожем завтраке попробуйте вспомнить её, пока собираете тарелку. Вам уже есть с чем сравнить свою порцию.</p></section><section class="" id="reviews"><h2 id="отзывы">💬 Отзывы о работе с Андреем</h2><figure class="review"><img loading="lazy" src="reviews/photo-1.jpg" alt="Виктория М. — о поддержке между тренировками и питании"></figure><figure class="review"><img loading="lazy" src="reviews/photo-2.jpg" alt="Иван К. — о питании без жёстких диет"></figure><details><summary>Посмотреть ещё 11 отзывов</summary><figure class="review"><img loading="lazy" src="reviews/photo-3.jpg" alt="Елена Л. — о двух месяцах занятий и сопровождении"></figure><figure class="review"><img loading="lazy" src="reviews/photo-4.jpg" alt="Анастасия Ш. — о разборе питания"></figure><figure class="review"><img loading="lazy" src="reviews/photo-5.jpg" alt="Людмила Николаева — о возвращении в зал и работе с питанием"></figure><figure class="review"><img loading="lazy" src="reviews/photo-6.jpg" alt="Алевтина — об упражнениях и изменениях объёмов"></figure><figure class="review"><img loading="lazy" src="reviews/photo-7.jpg" alt="Илья Петров — о технике упражнений и рационе"></figure><figure class="review"><img loading="lazy" src="reviews/photo-8.jpg" alt="Рената Нестерова — о многолетней работе с Андреем"></figure><figure class="review"><img loading="lazy" src="reviews/photo-9.jpg" alt="Анна К. — об индивидуальном подходе"></figure><figure class="review"><img loading="lazy" src="reviews/photo-10.jpg" alt="Анастасия Киселёва — о подборе программы"></figure><figure class="review"><img loading="lazy" src="reviews/photo-11.jpg" alt="Диана Плотникова — о внимании тренера"></figure><figure class="review"><img loading="lazy" src="reviews/photo-12.jpg" alt="Ксения Сидорова — об атмосфере тренировок"></figure><figure class="review"><img loading="lazy" src="reviews/photo-13.jpg" alt="Beescus — о занятиях с Андреем"></figure></details></section><section class="cta" id="join"><h2 id="как-продолжить-в-группе-втянулась">🤝 Как продолжить в группе «Втянулась»</h2><p>Если вы хотите научиться разбираться во всём своём рационе и регулярно тренироваться, я приглашаю вас в «Втянулась». За 60 дней мы пройдём 60 шагов. Вы получите расчёт белков, жиров и углеводов и план тренировок с видео упражнений. Раз в неделю мы встречаемся на часовом эфире и подробно разбираем ситуацию одной участницы.</p><p>Цель — чтобы после проекта вы могли сами спланировать питание и тренировки на обычную неделю, а после поездки или пропуска знали, с какого действия вернуться.</p><a class="button" href="https://t.me/Trainer_zverkov">Узнать о ближайшем потоке в Telegram</a></section></article><footer>© 2026 Андрей · Втянулась</footer></main><script>
+  /* Тема: запоминается в браузере */
+  const root=document.documentElement,themeBtn=document.getElementById('themeBtn');
+  try{const saved=localStorage.getItem('lm-theme');if(saved){root.dataset.theme=saved}}catch(e){}
+  const icon=()=>themeBtn.textContent=root.dataset.theme==='dark'?'☀':'☾';icon();
+  themeBtn.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';icon();try{localStorage.setItem('lm-theme',root.dataset.theme)}catch(e){}});
+  /* Прогресс чтения */
+  const bar=document.getElementById('progress');
+  addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+</script></body></html>
